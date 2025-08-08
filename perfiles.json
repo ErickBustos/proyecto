@@ -1,0 +1,68 @@
+{
+    "Erick": [
+        {
+            "vehiculo": "moto",
+            "tiempo": 18.78
+        }
+    ],
+    "Alberto": [
+        {
+            "vehiculo": "camioneta",
+            "tiempo": 22.78
+        }
+    ],
+    "loss": [
+        {
+            "vehiculo": "moto",
+            "tiempo": 67.46
+        }
+    ],
+    "xassasinx": [
+        {
+            "vehiculo": "moto",
+            "tiempo": 63.83
+        }
+    ],
+    "sis": [
+        {
+            "vehiculo": "moto",
+            "tiempo": 49.52
+        }
+    ],
+    "robertin": [
+        {
+            "vehiculo": "camioneta",
+            "tiempo": 14.56
+        }
+    ],
+    "Daniel": [
+        {
+            "vehiculo": "camioneta",
+            "tiempo": 25.64
+        }
+    ],
+    "daniel.2": [
+        {
+            "vehiculo": "camioneta",
+            "tiempo": 10.6
+        }
+    ],
+    "roberto2": [
+        {
+            "vehiculo": "moto",
+            "tiempo": 7.62
+        }
+    ],
+    "datos  2": [
+        {
+            "vehiculo": "auto",
+            "tiempo": 6.87
+        }
+    ],
+    "prueba mil": [
+        {
+            "vehiculo": "moto",
+            "tiempo": 6.04
+        }
+    ]
+}
